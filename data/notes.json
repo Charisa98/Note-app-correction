@@ -1,0 +1,80 @@
+[
+  {
+    "id": "ef9ee616-b364-4781-8419-3f2e26b84b3d",
+    "title": "personal time",
+    "content": "feeding, napping and gisting",
+    "tags": [
+      "chilling "
+    ],
+    "createdAt": "2025-10-07T12:22:12.118Z",
+    "updatedAt": "2025-10-07T13:09:18.781Z"
+  },
+  {
+    "id": "2c3547e4-d712-4960-a5c0-2b5cd16bc732",
+    "title": "Buy Foodstuffs",
+    "content": "Bag of rice, bag of beans, semovita",
+    "tags": [
+      "Food"
+    ],
+    "createdAt": "2025-10-07T12:24:39.431Z",
+    "updatedAt": "2025-10-07T12:24:39.431Z"
+  },
+  {
+    "id": "900a08b7-37cc-489c-8cd5-2411d77bfb42",
+    "title": "To-do",
+    "content": "Read for an hour, meditation , exercise a bit",
+    "tags": [
+      "Time-table"
+    ],
+    "createdAt": "2025-10-07T12:27:17.876Z",
+    "updatedAt": "2025-10-07T12:27:17.876Z"
+  },
+  {
+    "id": "63e8542f-4bde-48f1-a558-99bbe9422841",
+    "title": "my favourite movie",
+    "content": " weak hero class, shop for killers , marry my husband",
+    "tags": [
+      "chilling"
+    ],
+    "createdAt": "2025-10-07T13:10:24.706Z",
+    "updatedAt": "2025-10-07T13:18:19.722Z"
+  },
+  {
+    "id": "d37546d8-7f40-4a61-b895-73380a6d1f5d",
+    "title": "Bookings",
+    "content": "1. Wedding hall\n2. Ball room\n3. Event planning",
+    "tags": [
+      "Book-keeping"
+    ],
+    "createdAt": "2025-10-07T13:39:51.271Z",
+    "updatedAt": "2025-10-07T13:39:51.271Z"
+  },
+  {
+    "id": "ddf2ed7c-2ca2-4a77-8a2b-3554c03e558b",
+    "title": "Movie to watch",
+    "content": " female general , immortal accesion, coroners diary",
+    "tags": [],
+    "createdAt": "2025-11-11T04:19:14.830Z",
+    "updatedAt": "2025-11-11T04:19:14.830Z"
+  },
+  {
+    "id": "646f56f7-82c3-4d44-99d7-597e424c57ed",
+    "title": "Instrument to get",
+    "content": "Industrial machine\nTapping machine '\nEyelet machine",
+    "tags": [
+      "Fashion brand"
+    ],
+    "createdAt": "2025-11-11T04:32:37.247Z",
+    "updatedAt": "2025-11-11T04:32:37.247Z"
+  },
+  {
+    "id": "85efa727-02d5-40e1-873c-d130372e475a",
+    "title": "My wish list",
+    "content": "1. latest hp system that works effectively for my developing skills \n2. An full equipped working room\n3. Upgrade my phone high tech network",
+    "tags": [
+      "Wish"
+    ],
+    "createdAt": "2025-11-11T04:36:02.912Z",
+    "updatedAt": "2025-11-11T04:36:02.912Z"
+  }
+]
